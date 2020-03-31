@@ -1,10 +1,10 @@
-Kemudian kita buka cmd / command prompt dengan cara ketikkan wind + R
-Ketikkan node -v untuk cek versi nodeJs atau npm -v untuk cek versi npm
-Untuk menginstal angular ketikan npm install -g @angular/cli 
+* Kemudian kita buka cmd / command prompt dengan cara ketikkan wind + R
+* Ketikkan node -v untuk cek versi nodeJs atau npm -v untuk cek versi npm
+* Untuk menginstal angular ketikan npm install -g @angular/cli 
 
 ![1](https://user-images.githubusercontent.com/62324886/78003667-3e283380-7363-11ea-9681-53454200bf62.png)
 
-#  * Setelah selesai instalasinya pada cmd akan terlihat seperti berikut
+*Setelah selesai instalasinya pada cmd akan terlihat seperti berikut
 
 ![22](https://user-images.githubusercontent.com/62324886/78003966-aaa33280-7363-11ea-936e-7eecae1a0d77.png)
 
